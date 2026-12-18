@@ -8,6 +8,21 @@
 
 Bystok is a tokenized-stock scanner for BNB Chain. Tokenized stocks (like NVDAB or TSLAon) track real shares, but the token can trade thin, at a wide spread, or away from the real share price, especially when the US market is closed. Bystok puts the facts a beginner needs on one screen before they buy: the real stock and its price, who issues the token and how it is backed, liquidity, spread, price deviation, whether the market is open, and the key risks in plain English, ending in a simple verdict. All data comes live from the Binance Web3 API.
 
+Built for **BNB Hack: Tokenized Stocks Edition**.
+
+<p align="center">
+  <a href="https://bystok.vercel.app"><img src="public/screenshot.jpg" alt="Bystok scanner report for NVDAB: liquidity, spread, price deviation, market status and key risks" width="900"></a>
+</p>
+
+## Tech stack
+
+- **Next.js 16** (App Router) and **React 19**, written in **TypeScript**
+- **Tailwind CSS 4** for styling
+- **TanStack Query** for live data that refreshes every 30 seconds
+- **wagmi** and **viem** for wallet connect on BNB Chain, plus **WalletConnect**
+- **Binance Web3 API**, called from Next.js server routes
+- Hosted on **Vercel**
+
 ## Features
 
 - **Scanner report**: underlying stock, issuer and backing (with attestation report link), liquidity, spread, price deviation (adjusted for shares per token) and market status, graded Good / Caution / Risky, plus an overall verdict and key risks.
